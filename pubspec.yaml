@@ -1,0 +1,79 @@
+name: guardianos_ai
+description: GuardianOS AI — Privacy Security Platform for Android
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # ── Device Info & App Reading ──────────────────────────────
+  device_apps: ^2.2.0              # Auto-read all installed apps
+  device_info_plus: ^9.1.2         # Auto-read device hardware info
+  package_info_plus: ^5.0.1        # Read own app info
+  installed_apps: ^1.3.2           # Fallback app reader
+
+  # ── Background Service ─────────────────────────────────────
+  flutter_background_service: ^5.0.5    # Continuous background scanning
+  workmanager: ^0.5.2                   # Periodic background tasks
+  flutter_local_notifications: ^17.0.0  # Threat alert notifications
+
+  # ── Permissions ────────────────────────────────────────────
+  permission_handler: ^11.3.0      # Runtime permissions
+  usage_stats: ^1.0.2              # App usage statistics
+
+  # ── Network ────────────────────────────────────────────────
+  http: ^1.2.0                     # API calls to backend
+  web_socket_channel: ^2.4.3       # Real-time threat events
+  connectivity_plus: ^5.0.2        # Network status
+
+  # ── Storage ────────────────────────────────────────────────
+  flutter_secure_storage: ^9.0.0   # Encrypted key storage
+  sqflite: ^2.3.3                  # Local SQLite database
+  path_provider: ^2.1.2            # File paths
+  shared_preferences: ^2.2.2       # Simple prefs
+
+  # ── Encryption (Vault) ─────────────────────────────────────
+  encrypt: ^5.0.3                  # AES-256 encryption
+  pointycastle: ^3.7.4             # Crypto primitives
+  crypto: ^3.0.3                   # Hash functions
+
+  # ── UI ─────────────────────────────────────────────────────
+  fl_chart: ^0.67.0                # Privacy score charts
+  lottie: ^3.1.0                   # Animations
+  google_fonts: ^6.2.1             # Typography
+  flutter_animate: ^4.5.0          # Micro-animations
+  shimmer: ^3.0.0                  # Loading shimmer
+
+  # ── Firebase ───────────────────────────────────────────────
+  firebase_core: ^2.32.0
+  firebase_auth: ^4.19.0
+  firebase_messaging: ^14.9.0      # Push notifications
+  cloud_firestore: ^4.17.0         # Real-time DB sync
+
+  # ── Utils ──────────────────────────────────────────────────
+  intl: ^0.19.0
+  uuid: ^4.3.3
+  rxdart: ^0.27.7                  # Reactive streams
+  get_it: ^7.6.7                   # Dependency injection
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.2
+  build_runner: ^2.4.8
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
+    - assets/lottie/
+    - assets/models/          # TFLite models
+  fonts:
+    - family: Orbitron
+      fonts:
+        - asset: assets/fonts/Orbitron-Regular.ttf
+        - asset: assets/fonts/Orbitron-Bold.ttf
+          weight: 700
